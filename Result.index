@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="Parants">
+        
+
+        <header>
+            <h1>Riyadh Season ُEvents</h1>  
+            <div class="decorative-image">
+                <a href="Project.html"><img src="bigjs.gif" alt="" width="200px"></a>
+                
+            </div>
+             
+         <!-- <figure class="decorative-image"><img src="bigjs.gif" alt="" width="200px"></figure>-->
+        
+        <input type="button" id="toggle" value="Skip">
+        <nav class="Menu">
+            <a href="Project.html">Home</a>
+            <a href="Project.html">History</a>
+            <a href="Project.html">Locations</a>
+            <a href="Project.html">Catering</a>
+            <a href="Project.html">Order Online</a>
+        </nav> 
+        </header>
+        <div class="imp">
+        <article>
+
+            <h2>Your Form has been submitted</h2>
+            <h3>You entered the following data: </h3>
+            <script>
+                var a = location.search;
+                a = decodeURIComponent (a);
+                
+                a = a.substring(1);
+                //document.write(a);
+              
+              
+                for(i = 0 ; i< a.length ; i++)
+            {
+               a= a.replace("+" , " ");
+                                       
+            }
+            var b = a.split("&");
+
+            for(i = 0 ; i< b.length ; i++)
+            {
+                document.write( "&nbsp; &nbsp; &nbsp;"+b[i] + "<br>")
+            }
+            </script>
+        </article>
+
+        <footer>
+            <p>150  Riyadh  BIvd -Zone A <br> <b>(966) 800-000-0000</b> </p>
+               <p>360 Winter Wonderland- Gate  <br> <b>(966) 800-000-0001</b></p> 
+
+            <p>783 Boulevard World - Entrance 2 <br><b> (966) 800-000-0002</b></p>
+        </footer>
+    </div>
+
+</body>
+</html>
+
+<style>
+    *{
+        padding: 0 ;
+        margin: 0;
+        border:0 ;
+    }
+
+    body{padding: 1em;}
+    body{background-color: beige;}
+    .Parants{max-width: 760px;}
+    .Parants{margin: auto;}
+    .Parants{height: 850px;}
+    .Parants{background-color: #FFCC66;}
+    .Parants{border: 2px solid black;}
+    h1{font-size: 1.5em;}
+    h1{height: 1.4em;}
+    h2{text-align: center;}
+    h2{margin: 10px; color: red;}
+    h3{margin-left: 15px;}
+   
+ 
+
+
+    .decorative-image{padding-right: 0em;}
+    .decorative-image{float: left;}
+    .decorative-image{position: absolute;}
+    
+    p{margin-left:20px ;}
+    h1{width: 50%; font-size: 25px;}
+    h1{float: right;}
+    h1{padding: 10px;}
+    .decorative-image{width: 30%;}
+    .decorative-image{float: left;}
+    article p {margin-left: 5px;}
+
+   #toggle{position: absolute;}
+   #toggle{z-index: -1;}
+   #toggle:focus{position: absolute;}
+   #toggle:focus{right: 600px;}
+   #toggle:focus{z-index: 1;}
+   #toggle{width:  100px;}
+
+
+    article p{padding: 5px;}
+    article{width: 70%;}
+    article{background-color:lightgrey;}
+    article{float: right;}
+    article{border-left: 2px solid black;}
+    
+    footer{clear: both;}
+    footer{border-left: 2px solid black;}
+    footer{border-bottom: 2px solid black;}
+
+    
+    .imp footer{width: 70%;}
+    .imp footer{float: right;}
+    .imp footer p{padding: 15px;}
+    footer{background-color: black;}
+    footer{color: white;}
+    footer{text-align: right;}
+
+    
+
+
+    .Menu a:hover, a:focus{transform:scale(1.2) ;}
+    .Menu a:hover, a:focus{transition-delay:0.2s;}
+    .Menu a:hover, a:focus{transition-duration:1s ;}
+    .Menu a:hover, a:focus{color:red;}
+    .Menu a:hover, a:focus{background-color: white;}
+    .Menu a:hover, a:focus{padding: 8px;}
+
+  
+  
+
+    nav{border: 2px solid black;}
+    nav{padding: 0;}
+    nav{width: 30%;}
+    nav{float: right;} 
+    nav{text-align: center;}
+    label{display: none;}
+    label{position: relative;}
+    label{float: right;}
+    label{color: white;}
+    label{background-color: black;}
+    .Menu{padding: 7px;}
+    nav{float: right;}
+    nav{width: 67.9%;}
+    nav a:link{text-decoration: none;}
+    nav a{color: white;}
+    nav a{margin: 0.5em;}
+    nav{background-color: black;}
+
+</style>

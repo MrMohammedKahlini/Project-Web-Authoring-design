@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Project style.css">
+    <title>Riyadh Season events</title>
+</head>
+<body>
+    
+    <div class="Parants">
+        
+
+        <header>
+            <h1>Riyadh Season ُEvents</h1>  
+
+            <p class="decorative-image"><img src="bigjs.gif" alt="" width="200px"></p>
+            
+           
+        
+        <input type="button" id="toggle" value="Skip Navigation" >
+        <nav class="Menu">
+            <a href="Project.html">Home</a>
+            <a href="Project.html">Events</a>
+            <a href="Project.html">Locations</a>  
+            <a href="Project.html">Booking</a>
+            <a href="Project.html">Tickets</a>
+        </nav> 
+        </header>
+        <div class="imp">
+
+        <article>
+           <h2>Riyadh Season Reservations</h2>
+            
+           <p class="Importent" style="color: red;">indicates a required filed</p>
+
+           <form action="Result.html" method="get">
+            <fieldset>
+                <p>
+                    <label for="name">
+                     <P class="Importent">Name</P> 
+                       <input type="text" required name="name" id="name">
+                    </label>
+                  </p>
+
+                  <p>
+                    <label for="email">
+                      <p class="Importent">Email:</p>
+                      <input type="email" required  name="email" id="email" >
+                    </label>
+
+                </p>
+            
+             <p class="Importent">Event date:</p>
+            <select id="month" name="month">
+            <option  value="January">January</option>
+            <option value="February">February</option>
+            <option value="March">March</option>
+            <option value="April">April</option>
+            <option value="May">May</option>
+            <option value="June">June</option>
+            <option value="July">July</option>
+            <option value="August">August</option>
+            <option value="September">September</option>
+            <option value="October">October</option>
+            <option value="November">November</option>
+            <option value="December">December</option>
+          </select>
+          <select id="day" name="day">
+            <script>
+              for (let i = 1; i <= 31; i++) {
+                document.write('<option value="' + i + '">' + i + '</option>');
+              }
+            </script>
+           </select>
+
+           <select id="year" name="year">
+            <script>
+              const currentYear = new Date().getFullYear();
+              for (let i = 1900; i <= currentYear; i++) {
+                document.write('<option value="' + i + '">' + i + '</option>');
+              }
+            </script>
+          </select>
+        
+            <p class="Importent">Activities </p>
+          <select name="Activities" id="Activities">
+            <option value="Please select">Please select</option>
+            <option value="Sports">Sports</option>
+            <option value="Arts">Arts</option>
+            <option value="Recreation">Recreation</option>
+            <option value="Exhibitions">Exhibitions</option>
+            <option value="Other">other</option>
+          </select>
+
+        <p>
+          <label for="NumberofGusts">
+            <p class="Importent">Number of People</p>
+           <input type="number" required name="Number" id="Number">
+    
+         </label>
+   
+        </p>
+        
+          
+
+       
+          <p>Other Information (hours, Catering needs, ets.)</p>
+          <textarea  name="OtherInformation" id="OtherInformation" required rows=5 cols=45></textarea>
+
+
+          <fieldset>
+            <button type="submit" class="Submit"> Submit</button>
+          </fieldset>
+        </form>
+        </article>
+      
+            <footer>
+                <p>150  Riyadh  BIvd -Zone A<br> <b>(966) 800-000-0000</b> </p>
+                   <p>360 Winter Wonderland- Gate 3 <br> <b>(966) 800-000-0001</b></p> 
+
+                <p>783 Boulevard World - Entrance 2 <br><b> (966) 800-000-0002</b></p>
+            </footer>
+          </div>
+        </div>
+    </div>
+
+
+</div>
+</body>
+</html>
+
+<style>
+    *{
+        padding: 0 ;
+        margin: 0;
+        border:0 ;
+    }
+
+    body{padding: 1em;}
+    body{background-color: beige;}
+    .Parants{max-width: 760px;}
+    .Parants{margin: auto;}
+    .Parants{height: 850px;}
+    .Parants{background-color: #FFCC66;}
+    .Parants{border: 2px solid black;}
+    h1{font-size: 1.5em;}
+    h1{height: 1.4em;}
+    h2{text-align: center;}
+    h2{margin: 10px; color: red;}
+
+
+   input{width: 300px; height: 20px;}
+   input{margin-left:30px ;}
+    select{width: 100px; height: 20px;}
+    #month{margin-left: 30px;}
+    #Meal{margin-left: 30px;}
+    textarea{margin-left: 30px;}
+    p{margin-left: 30px;}
+    .Importent::before{content: "*"; color: red;}
+    .Submit{margin:0 200px 30px;}
+    .Submit{padding: 10px;}
+    .Submit{background-color: #FFCC66; font-weight: bold;}
+    .Submit{margin-top:5px ;}
+  .Submit{box-shadow: 0 1px 1px;}
+  .Submit{border-radius: 15%;}
+
+
+    .decorative-image{padding-right: 0em;}
+    .decorative-image{float: left;}
+    .decorative-image{position: absolute;}
+    
+    h1{width: 50%; font-size: 25px;}
+    h1{float: right;}
+    h1{padding: 10px;}
+    .decorative-image{width: 30%;}
+    .decorative-image{float: left;}
+    
+   #toggle{position: absolute;}
+   #toggle{z-index: -1;}
+   #toggle:focus{position: absolute;}
+   #toggle:focus{right: 600px;}
+   #toggle:focus{z-index: 1;}
+   #toggle{width:  100px;}
+    #Number{width: 50px;}
+
+    article p{padding: 5px;}
+    article{width: 70%;}
+    article{background-color:lightgrey;}
+    article{float: right;}
+    article{border-left: 2px solid black;}
+    
+    footer{clear: both;}
+    footer{border-left: 2px solid black;}
+    footer{border-bottom: 2px solid black;}
+
+    
+    .imp footer{width: 70%;}
+    .imp footer{float: right;}
+    .imp footer p{padding: 15px;}
+    footer{background-color: black;}
+    footer{color: white;}
+    footer{text-align: right;}
+
+    
+    input:valid{background-color:#d1f4bd;}
+    input:focus{background-color: #cce5cf;}
+
+
+    textarea:focus{background-color: #cce5cf;}
+    textarea:valid{background-color:#d1f4bd;}
+
+
+    .Menu a:hover, a:focus{transform:scale(1.2) ;}
+    .Menu a:hover, a:focus{transition-delay:0.2s;}
+    .Menu a:hover, a:focus{transition-duration:1s ;}
+    .Menu a:hover, a:focus{color:red;}
+    .Menu a:hover, a:focus{background-color: white;}
+    .Menu a:hover, a:focus{padding: 8px;}
+
+    
+
+    nav{border: 2px solid black;}
+    nav{padding: 0;}
+    nav{width: 30%;}
+    nav{float: right;} 
+    nav{text-align: center;}
+    label{display: none;}
+    label{position: relative;}
+    label{float: right;}
+    label{color: white;}
+    label{background-color: black;}
+    .Menu{padding: 7px;}
+    nav{float: right;}
+    nav{width: 67.9%;}
+    nav a:link{text-decoration: none;}
+    nav a{color: white;}
+    nav a{margin: 0.5em;}
+    nav{background-color: black;}
+
+</style>
